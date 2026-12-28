@@ -4,3 +4,4 @@ rixface.map
 *.o
 *.ps-exe
 build.log
+.cache/

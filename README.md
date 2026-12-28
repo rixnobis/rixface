@@ -6,3 +6,7 @@ My face, drawn by a PlayStation. `face.svg` is the source; `svg2ps1.py face.svg 
 
     git submodule update --init --recursive
     make
+
+clangd works without setting anything up: `compile_flags.txt` and `.clangd` have the flags. It needs the submodules,
+`mipsel-none-elf-g++` on `PATH` (a link to `mipsel-linux-gnu-g++` with that name will do),
+and an editor that passes `--query-driver=**/mipsel-*-g*` to clangd, as `.vscode/` does.
